@@ -64,7 +64,7 @@ An AI-powered smart gardening system designed to support plant health classifica
 
 ## 📊 GitHub Statistics
 
-[https://github-readme-stats.vercel.app/api?username=sylvestre-12&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=sylvestre-12\&show_icons=true\&theme=tokyonight)" height="170" />   \[https://github-readme-stats.vercel.app/api/top-langs/?username=sylvestre-12&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=sylvestre-12\&layout=compact\&theme=tokyonight)
+[https://github-readme-stats.vercel.app/api?username=sylvestre-12&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=sylvestre-12\&show_icons=true\&theme=tokyonight)[https://github-readme-stats.vercel.app/api/top-langs/?username=sylvestre-12&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=sylvestre-12\&layout=compact\&theme=tokyonight)
 
 ## 🤝 Let's Connect
 
