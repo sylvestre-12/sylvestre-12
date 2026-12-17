@@ -53,10 +53,7 @@ An AI-powered smart gardening system designed to support plant health classifica
 **I'm always interested in building useful technology and collaborating on exciting projects!**
 ---
 
----
 
-
----
 
 ## 🛠️ Technologies & Tools
 
