@@ -51,3 +51,17 @@ An AI-powered smart gardening system designed to support plant health classifica
 - **Location:** Kigali, Rwanda
 
 **I'm always interested in building useful technology and collaborating on exciting projects!**
+---
+
+## 🛠️ Technologies & Tools
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,python,fastapi,flutter,dart,postgres,prisma,tailwind,git,github,vscode,vercel](https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,python,fastapi,flutter,dart,postgres,prisma,tailwind,git,github,vscode,vercel)" /> \</p>
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sylvestre-12&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=sylvestre-12\&show_icons=true\&theme=tokyonight)" height="170" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sylvestre-12&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=sylvestre-12\&layout=compact\&theme=tokyonight)" height="170" /> \</p>
+
+## 🤝 Let's Connect
+
+I'm open to software engineering internships, junior developer opportunities, freelance projects, and open-source collaboration.\</p>
+
