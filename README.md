@@ -55,6 +55,9 @@ An AI-powered smart gardening system designed to support plant health classifica
 
 ---
 
+
+---
+
 ## 🛠️ Technologies & Tools
 
 \<p align="left">   \<img src="[https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,python,fastapi,flutter,dart,postgres,prisma,tailwind,git,github,vscode,vercel](https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,python,fastapi,flutter,dart,postgres,prisma,tailwind,git,github,vscode,vercel)" /> \</p>
@@ -66,3 +69,4 @@ An AI-powered smart gardening system designed to support plant health classifica
 ## 🤝 Let's Connect
 
 I'm open to software engineering internships, junior developer opportunities, freelance projects, and open-source collaboration.
+
