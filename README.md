@@ -1,0 +1,53 @@
+# Hi, I'm Sylvestre Ntegerejimana 👋
+
+### Full-Stack Software Engineer | Next.js | TypeScript | React | Node.js
+
+I'm a Software Engineering graduate from Adventist University of Central Africa (AUCA), based in Kigali, Rwanda.
+
+I enjoy building modern web and mobile applications that solve real-world problems.
+
+## 🚀 Technical Skills
+
+- **Frontend:** React.js, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Backend:** Node.js, FastAPI, REST APIs
+- **Database:** PostgreSQL, Prisma ORM
+- **Mobile:** Flutter, Dart
+- **AI & Machine Learning:** Python, PyTorch, ResNet18
+- **Tools:** Git, GitHub, VS Code, Vercel
+
+## 💻 Featured Projects
+
+### 1. Traffic Management & Driving Examination System
+
+A multilingual online driving examination platform supporting English, French, and Kinyarwanda.
+
+**Technologies:** Next.js, TypeScript, Prisma, PostgreSQL.
+
+### 2. CheckInAI
+
+An intelligent barcode-based digital attendance system with check-in/check-out tracking, anomaly detection, and reporting.
+
+**Technologies:** Next.js, Flutter, Prisma, PostgreSQL.
+
+[View Repository](https://github.com/sylvestre-12/barcode)
+
+### 3. NutriGrow AI
+
+An AI-powered smart gardening system designed to support plant health classification and disease detection.
+
+**Technologies:** Next.js, FastAPI, Python, PyTorch, ResNet18.
+
+## 🎯 Career Interests
+
+- Junior Full-Stack Developer opportunities
+- Software Engineering internships
+- Freelance software development
+- Remote development opportunities
+- Open-source collaboration
+
+## 📫 Connect With Me
+
+- **GitHub:** [sylvestre-12](https://github.com/sylvestre-12)
+- **Location:** Kigali, Rwanda
+
+**I'm always interested in building useful technology and collaborating on exciting projects!**
